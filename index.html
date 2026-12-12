@@ -804,8 +804,8 @@ function defaults(){
       about:'Trabajo contigo desde la idea hasta la publicación. Como hago el guion, la grabación y la edición, tu proyecto mantiene la misma visión de principio a fin, sin intermediarios ni pérdidas de calidad.',
       stats:'Guion|Escribo la historia\nRodaje|Grabo cada escena\nEdición|Entrego listo para publicar\n360°|Recorridos virtuales',
       whatsapp:'56912345678', email:'', instagram:'', tiktok:'', linkedin:'', behance:'',
-      location:'Chile', currency:'CLP',
-      priceNote:'Precios referenciales en pesos chilenos. Cada proyecto se cotiza según su alcance.'
+      location:'Chile', currency:'USD',
+      priceNote:'Precios referenciales en dólares estadounidenses (USD). Cada proyecto se cotiza según su alcance.'
     },
     categories:[
       { id:'contenido', name:'Creación de contenido', short:'Contenido', sort:1, visible:true, process:true, visual:'process', image:'assets/img/contenido.webp',
@@ -827,19 +827,19 @@ function defaults(){
         subs:['Gestión de redes','Estrategia de marketing','Campañas pagadas'] }
     ],
     packages:[
-      { id:'pk_reel', kind:'paquete', category:'contenido', name:'Reel esencial', price:120000, period:'por video', sort:1, highlighted:false, desc:'Un video vertical listo para publicar.', features:['Guion narrativo','1 jornada corta de grabación','Edición con subtítulos','Hasta 60 segundos','1 ronda de cambios'] },
-      { id:'pk_mensual', kind:'paquete', category:'contenido', name:'Contenido mensual', price:750000, period:'al mes', sort:2, highlighted:true, desc:'Contenido constante para tu marca, todos los meses.', features:['8 reels al mes','Calendario de guiones','2 jornadas de grabación','Edición + motion graphics básicos','Entrega semanal'] },
-      { id:'pk_inmo', kind:'paquete', category:'contenido', name:'Propiedad completa', price:220000, period:'por propiedad', sort:3, highlighted:false, desc:'Para corredoras e inmobiliarias.', features:['Recorrido en video horizontal y vertical','Recorrido 360° navegable','Fotos de los espacios','Entrega en 72 horas'] },
-      { id:'pk_landing', kind:'paquete', category:'web', name:'Landing page', price:350000, period:'por proyecto', sort:4, highlighted:false, desc:'Una página enfocada en un objetivo.', features:['Diseño a medida','Adaptada a celulares','Formulario + WhatsApp','Publicación y dominio'] },
-      { id:'pk_web', kind:'paquete', category:'web', name:'Sitio web pro', price:750000, period:'por proyecto', sort:5, highlighted:true, desc:'Sitio completo con panel para editar.', features:['Hasta 6 secciones','Panel autoadministrable','SEO básico','Animaciones y detalles 3D'] },
-      { id:'pk_brand', kind:'paquete', category:'diseno', name:'Branding completo', price:450000, period:'por proyecto', sort:6, highlighted:true, desc:'Tu identidad lista para usar en todo.', features:['Logo + variantes','Paleta y tipografías','Manual de marca','Plantillas para redes'] },
-      { id:'pk_redes', kind:'paquete', category:'redes', name:'Gestión esencial', price:300000, period:'al mes', sort:7, highlighted:false, desc:'Presencia constante y ordenada.', features:['12 publicaciones al mes','Diseño de piezas','Copys y hashtags','Reporte mensual'] },
-      { id:'pk_estrategia', kind:'paquete', category:'redes', name:'Gestión + estrategia', price:550000, period:'al mes', sort:8, highlighted:true, desc:'Crecimiento con objetivos claros.', features:['Estrategia de marketing','16 publicaciones + 8 historias','Campañas pagadas (gestión)','Reunión mensual de resultados'] },
-      { id:'sv_logo', kind:'servicio', category:'diseno', name:'Logo', price:120000, period:'', sort:20, desc:'3 propuestas + archivos finales' },
-      { id:'sv_flyer', kind:'servicio', category:'diseno', name:'Flyer', price:25000, period:'por pieza', sort:21, desc:'Impresión o digital' },
-      { id:'sv_motion', kind:'servicio', category:'contenido', name:'Motion graphics', price:90000, period:'desde', sort:22, desc:'Animación de logo, textos o infografías' },
-      { id:'sv_360', kind:'servicio', category:'contenido', name:'Recorrido 360°', price:150000, period:'por propiedad', sort:23, desc:'Tour virtual navegable para web y portales' },
-      { id:'sv_edicion', kind:'servicio', category:'contenido', name:'Solo edición', price:60000, period:'por video', sort:24, desc:'Tú grabas, yo edito' }
+      { id:'pk_reel', kind:'paquete', category:'contenido', name:'Reel esencial', price:130, period:'por video', sort:1, highlighted:false, desc:'Un video vertical listo para publicar.', features:['Guion narrativo','1 jornada corta de grabación','Edición con subtítulos','Hasta 60 segundos','1 ronda de cambios'] },
+      { id:'pk_mensual', kind:'paquete', category:'contenido', name:'Contenido mensual', price:800, period:'al mes', sort:2, highlighted:true, desc:'Contenido constante para tu marca, todos los meses.', features:['8 reels al mes','Calendario de guiones','2 jornadas de grabación','Edición + motion graphics básicos','Entrega semanal'] },
+      { id:'pk_inmo', kind:'paquete', category:'contenido', name:'Propiedad completa', price:240, period:'por propiedad', sort:3, highlighted:false, desc:'Para corredoras e inmobiliarias.', features:['Recorrido en video horizontal y vertical','Recorrido 360° navegable','Fotos de los espacios','Entrega en 72 horas'] },
+      { id:'pk_landing', kind:'paquete', category:'web', name:'Landing page', price:390, period:'por proyecto', sort:4, highlighted:false, desc:'Una página enfocada en un objetivo.', features:['Diseño a medida','Adaptada a celulares','Formulario + WhatsApp','Publicación y dominio'] },
+      { id:'pk_web', kind:'paquete', category:'web', name:'Sitio web pro', price:820, period:'por proyecto', sort:5, highlighted:true, desc:'Sitio completo con panel para editar.', features:['Hasta 6 secciones','Panel autoadministrable','SEO básico','Animaciones y detalles 3D'] },
+      { id:'pk_brand', kind:'paquete', category:'diseno', name:'Branding completo', price:490, period:'por proyecto', sort:6, highlighted:true, desc:'Tu identidad lista para usar en todo.', features:['Logo + variantes','Paleta y tipografías','Manual de marca','Plantillas para redes'] },
+      { id:'pk_redes', kind:'paquete', category:'redes', name:'Gestión esencial', price:330, period:'al mes', sort:7, highlighted:false, desc:'Presencia constante y ordenada.', features:['12 publicaciones al mes','Diseño de piezas','Copys y hashtags','Reporte mensual'] },
+      { id:'pk_estrategia', kind:'paquete', category:'redes', name:'Gestión + estrategia', price:600, period:'al mes', sort:8, highlighted:true, desc:'Crecimiento con objetivos claros.', features:['Estrategia de marketing','16 publicaciones + 8 historias','Campañas pagadas (gestión)','Reunión mensual de resultados'] },
+      { id:'sv_logo', kind:'servicio', category:'diseno', name:'Logo', price:130, period:'', sort:20, desc:'3 propuestas + archivos finales' },
+      { id:'sv_flyer', kind:'servicio', category:'diseno', name:'Flyer', price:30, period:'por pieza', sort:21, desc:'Impresión o digital' },
+      { id:'sv_motion', kind:'servicio', category:'contenido', name:'Motion graphics', price:100, period:'desde', sort:22, desc:'Animación de logo, textos o infografías' },
+      { id:'sv_360', kind:'servicio', category:'contenido', name:'Recorrido 360°', price:160, period:'por propiedad', sort:23, desc:'Tour virtual navegable para web y portales' },
+      { id:'sv_edicion', kind:'servicio', category:'contenido', name:'Solo edición', price:65, period:'por video', sort:24, desc:'Tú grabas, yo edito' }
     ],
     works:[]
   };
@@ -1034,7 +1034,7 @@ async function loadData(){
 /* ---------- small helpers ---------- */
 function money(n, cur){
   if(n === '' || n == null || isNaN(Number(n))) return 'A cotizar';
-  try{ return new Intl.NumberFormat('es-CL', { style:'currency', currency: cur || 'CLP', maximumFractionDigits: (cur||'CLP') === 'CLP' ? 0 : 2 }).format(Number(n)); }
+  try{ return new Intl.NumberFormat('es-CL', { style:'currency', currency: cur || 'CLP', minimumFractionDigits: Number.isInteger(Number(n)) ? 0 : 2, maximumFractionDigits: (cur||'CLP') === 'CLP' || Number.isInteger(Number(n)) ? 0 : 2 }).format(Number(n)); }
   catch(e){ return '$' + Number(n).toLocaleString('es-CL'); }
 }
 function waLink(text){
