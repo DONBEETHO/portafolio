@@ -1,0 +1,309 @@
+{
+  "settings": {
+    "brand": "Carlos Parra",
+    "logoUrl": "",
+    "role": "Creador de contenido y diseñador",
+    "heroLabel": "Disponible para nuevos proyectos",
+    "heroTitle": "Contenido que se recuerda.",
+    "heroSub": "Escribo el guion, grabo cada escena y edito la pieza final. También diseño marcas, páginas web y estrategias para tus redes.",
+    "heroVideo": "assets/hero.mp4",
+    "heroPoster": "assets/hero-poster.jpg",
+    "aboutTitle": "Una sola persona, todo el proceso.",
+    "about": "Trabajo contigo desde la idea hasta la publicación. Como hago el guion, la grabación y la edición, tu proyecto mantiene la misma visión de principio a fin, sin intermediarios ni pérdidas de calidad.",
+    "stats": "Guion|Escribo la historia\nRodaje|Grabo cada escena\nEdición|Entrego listo para publicar\n360°|Recorridos virtuales",
+    "whatsapp": "56912345678",
+    "email": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "",
+    "behance": "",
+    "location": "Chile",
+    "currency": "CLP",
+    "priceNote": "Precios referenciales en pesos chilenos. Cada proyecto se cotiza según su alcance."
+  },
+  "categories": [
+    {
+      "id": "contenido",
+      "name": "Creación de contenido",
+      "short": "Contenido",
+      "sort": 1,
+      "visible": true,
+      "process": true,
+      "visual": "process",
+      "image": "assets/img/contenido.webp",
+      "subImages": {
+        "Videos y reels": "assets/img/contenido.webp",
+        "Motion graphics": "assets/img/motion.webp",
+        "Recorridos inmobiliarios": "assets/img/inmobiliario.webp",
+        "Recorridos 360°": "assets/img/inmobiliario.webp"
+      },
+      "desc": "Videos de principio a fin: escribo el guion narrativo, grabo las escenas y edito la pieza final. Además motion graphics y recorridos de propiedades, también en 360°.",
+      "roles": [
+        "Guion narrativo",
+        "Grabación",
+        "Edición"
+      ],
+      "subs": [
+        "Videos y reels",
+        "Motion graphics",
+        "Recorridos inmobiliarios",
+        "Recorridos 360°"
+      ]
+    },
+    {
+      "id": "web",
+      "name": "Páginas web",
+      "short": "Web",
+      "sort": 2,
+      "visible": true,
+      "visual": "web",
+      "image": "assets/img/web.webp",
+      "subImages": {},
+      "desc": "Sitios rápidos, claros y pensados para convertir visitas en clientes. Diseño, desarrollo y publicación.",
+      "roles": [
+        "Diseño UX/UI",
+        "Desarrollo",
+        "Publicación"
+      ],
+      "subs": [
+        "Landing pages",
+        "Sitios corporativos",
+        "Tiendas online"
+      ]
+    },
+    {
+      "id": "diseno",
+      "name": "Diseño gráfico",
+      "short": "Diseño",
+      "sort": 3,
+      "visible": true,
+      "visual": "design",
+      "image": "assets/img/diseno.webp",
+      "subImages": {},
+      "desc": "Identidades que se reconocen al primer vistazo: logos, branding completo y piezas gráficas para imprimir o publicar.",
+      "roles": [
+        "Concepto",
+        "Diseño",
+        "Manual de marca"
+      ],
+      "subs": [
+        "Logos",
+        "Branding",
+        "Flyers",
+        "Posts para redes"
+      ]
+    },
+    {
+      "id": "redes",
+      "name": "Redes sociales y marketing",
+      "short": "Redes",
+      "sort": 4,
+      "visible": true,
+      "visual": "social",
+      "image": "assets/img/redes.webp",
+      "subImages": {},
+      "desc": "Gestiono tus redes con una estrategia clara: qué publicar, cuándo y para quién, con reportes de resultados.",
+      "roles": [
+        "Estrategia",
+        "Gestión",
+        "Reportes"
+      ],
+      "subs": [
+        "Gestión de redes",
+        "Estrategia de marketing",
+        "Campañas pagadas"
+      ]
+    }
+  ],
+  "works": [],
+  "packages": [
+    {
+      "id": "pk_reel",
+      "kind": "paquete",
+      "category": "contenido",
+      "name": "Reel esencial",
+      "price": 120000,
+      "period": "por video",
+      "sort": 1,
+      "highlighted": false,
+      "desc": "Un video vertical listo para publicar.",
+      "features": [
+        "Guion narrativo",
+        "1 jornada corta de grabación",
+        "Edición con subtítulos",
+        "Hasta 60 segundos",
+        "1 ronda de cambios"
+      ]
+    },
+    {
+      "id": "pk_mensual",
+      "kind": "paquete",
+      "category": "contenido",
+      "name": "Contenido mensual",
+      "price": 750000,
+      "period": "al mes",
+      "sort": 2,
+      "highlighted": true,
+      "desc": "Contenido constante para tu marca, todos los meses.",
+      "features": [
+        "8 reels al mes",
+        "Calendario de guiones",
+        "2 jornadas de grabación",
+        "Edición + motion graphics básicos",
+        "Entrega semanal"
+      ]
+    },
+    {
+      "id": "pk_inmo",
+      "kind": "paquete",
+      "category": "contenido",
+      "name": "Propiedad completa",
+      "price": 220000,
+      "period": "por propiedad",
+      "sort": 3,
+      "highlighted": false,
+      "desc": "Para corredoras e inmobiliarias.",
+      "features": [
+        "Recorrido en video horizontal y vertical",
+        "Recorrido 360° navegable",
+        "Fotos de los espacios",
+        "Entrega en 72 horas"
+      ]
+    },
+    {
+      "id": "pk_landing",
+      "kind": "paquete",
+      "category": "web",
+      "name": "Landing page",
+      "price": 350000,
+      "period": "por proyecto",
+      "sort": 4,
+      "highlighted": false,
+      "desc": "Una página enfocada en un objetivo.",
+      "features": [
+        "Diseño a medida",
+        "Adaptada a celulares",
+        "Formulario + WhatsApp",
+        "Publicación y dominio"
+      ]
+    },
+    {
+      "id": "pk_web",
+      "kind": "paquete",
+      "category": "web",
+      "name": "Sitio web pro",
+      "price": 750000,
+      "period": "por proyecto",
+      "sort": 5,
+      "highlighted": true,
+      "desc": "Sitio completo con panel para editar.",
+      "features": [
+        "Hasta 6 secciones",
+        "Panel autoadministrable",
+        "SEO básico",
+        "Animaciones y detalles 3D"
+      ]
+    },
+    {
+      "id": "pk_brand",
+      "kind": "paquete",
+      "category": "diseno",
+      "name": "Branding completo",
+      "price": 450000,
+      "period": "por proyecto",
+      "sort": 6,
+      "highlighted": true,
+      "desc": "Tu identidad lista para usar en todo.",
+      "features": [
+        "Logo + variantes",
+        "Paleta y tipografías",
+        "Manual de marca",
+        "Plantillas para redes"
+      ]
+    },
+    {
+      "id": "pk_redes",
+      "kind": "paquete",
+      "category": "redes",
+      "name": "Gestión esencial",
+      "price": 300000,
+      "period": "al mes",
+      "sort": 7,
+      "highlighted": false,
+      "desc": "Presencia constante y ordenada.",
+      "features": [
+        "12 publicaciones al mes",
+        "Diseño de piezas",
+        "Copys y hashtags",
+        "Reporte mensual"
+      ]
+    },
+    {
+      "id": "pk_estrategia",
+      "kind": "paquete",
+      "category": "redes",
+      "name": "Gestión + estrategia",
+      "price": 550000,
+      "period": "al mes",
+      "sort": 8,
+      "highlighted": true,
+      "desc": "Crecimiento con objetivos claros.",
+      "features": [
+        "Estrategia de marketing",
+        "16 publicaciones + 8 historias",
+        "Campañas pagadas (gestión)",
+        "Reunión mensual de resultados"
+      ]
+    },
+    {
+      "id": "sv_logo",
+      "kind": "servicio",
+      "category": "diseno",
+      "name": "Logo",
+      "price": 120000,
+      "period": "",
+      "sort": 20,
+      "desc": "3 propuestas + archivos finales"
+    },
+    {
+      "id": "sv_flyer",
+      "kind": "servicio",
+      "category": "diseno",
+      "name": "Flyer",
+      "price": 25000,
+      "period": "por pieza",
+      "sort": 21,
+      "desc": "Impresión o digital"
+    },
+    {
+      "id": "sv_motion",
+      "kind": "servicio",
+      "category": "contenido",
+      "name": "Motion graphics",
+      "price": 90000,
+      "period": "desde",
+      "sort": 22,
+      "desc": "Animación de logo, textos o infografías"
+    },
+    {
+      "id": "sv_360",
+      "kind": "servicio",
+      "category": "contenido",
+      "name": "Recorrido 360°",
+      "price": 150000,
+      "period": "por propiedad",
+      "sort": 23,
+      "desc": "Tour virtual navegable para web y portales"
+    },
+    {
+      "id": "sv_edicion",
+      "kind": "servicio",
+      "category": "contenido",
+      "name": "Solo edición",
+      "price": 60000,
+      "period": "por video",
+      "sort": 24,
+      "desc": "Tú grabas, yo edito"
+    }
+  ]
+}
