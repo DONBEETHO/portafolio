@@ -1,16 +1,19 @@
 {
+  "meta": {
+    "rev": 1798469480041
+  },
   "settings": {
     "brand": "Carlos Parra",
     "logoUrl": "",
-    "role": "Creador de contenido y diseñador",
+    "role": "Contenido, marketing y desarrollo digital",
     "heroLabel": "Disponible para nuevos proyectos",
-    "heroTitle": "Contenido que se recuerda.",
-    "heroSub": "Escribo el guion, grabo cada escena y edito la pieza final. También diseño marcas, páginas web y estrategias para tus redes.",
+    "heroTitle": "Carlos Parra",
+    "heroSub": "Creo contenido, estrategias y productos digitales para marcas que quieren verse profesionales y vender más: desde el guion y la grabación hasta la web, la app y la automatización.",
     "heroVideo": "assets/hero.mp4",
     "heroPoster": "assets/hero-poster.jpg",
-    "aboutTitle": "Una sola persona, todo el proceso.",
-    "about": "Trabajo contigo desde la idea hasta la publicación. Como hago el guion, la grabación y la edición, tu proyecto mantiene la misma visión de principio a fin, sin intermediarios ni pérdidas de calidad.",
-    "stats": "Guion|Escribo la historia\nRodaje|Grabo cada escena\nEdición|Entrego listo para publicar\n360°|Recorridos virtuales",
+    "aboutTitle": "Sobre mí",
+    "about": "Soy Carlos Parra. Acompaño a marcas, inmobiliarias y hospedajes en todo su camino digital: grabo y edito su contenido, diseño su identidad, gestiono sus redes y construyo las páginas, aplicaciones y automatizaciones que les ahorran tiempo. Un solo responsable, una misma visión de principio a fin.",
+    "stats": "9|Servicios integrados\n1|Solo contacto para todo tu proyecto\n48h|Para recibir una primera propuesta\n100%|Pensado para verse bien en celular",
     "whatsapp": "56912345678",
     "email": "",
     "instagram": "",
@@ -26,58 +29,94 @@
       "id": "contenido",
       "name": "Creación de contenido",
       "short": "Contenido",
+      "icon": "camera",
       "sort": 1,
       "visible": true,
-      "process": true,
-      "visual": "process",
       "image": "assets/img/contenido.webp",
       "subImages": {
-        "Videos y reels": "assets/img/contenido.webp",
-        "Motion graphics": "assets/img/motion.webp",
-        "Recorridos inmobiliarios": "assets/img/inmobiliario.webp",
-        "Recorridos 360°": "assets/img/inmobiliario.webp"
+        "Motion graphics": "assets/img/motion.webp"
       },
-      "desc": "Videos de principio a fin: escribo el guion narrativo, grabo las escenas y edito la pieza final. Además motion graphics y recorridos de propiedades, también en 360°.",
+      "desc": "Videos de principio a fin: escribo el guion, grabo las escenas y edito la pieza final, con motion graphics cuando el proyecto lo pide.",
       "roles": [
-        "Guion narrativo",
+        "Guion",
         "Grabación",
         "Edición"
       ],
       "subs": [
         "Videos y reels",
-        "Motion graphics",
-        "Recorridos inmobiliarios",
-        "Recorridos 360°"
+        "Videos corporativos",
+        "Motion graphics"
       ]
     },
     {
-      "id": "web",
-      "name": "Páginas web",
-      "short": "Web",
+      "id": "realestate",
+      "name": "Real estate y hospedajes",
+      "short": "Real estate",
+      "icon": "home",
       "sort": 2,
       "visible": true,
-      "visual": "web",
-      "image": "assets/img/web.webp",
+      "image": "assets/img/inmobiliario.webp",
       "subImages": {},
-      "desc": "Sitios rápidos, claros y pensados para convertir visitas en clientes. Diseño, desarrollo y publicación.",
+      "desc": "Recorridos en video y fotografía profesional de propiedades, cabañas, hoteles y departamentos para Airbnb, Booking y portales inmobiliarios.",
       "roles": [
-        "Diseño UX/UI",
-        "Desarrollo",
-        "Publicación"
+        "Recorridos en video",
+        "Fotografía",
+        "Edición"
       ],
       "subs": [
-        "Landing pages",
-        "Sitios corporativos",
-        "Tiendas online"
+        "Recorridos inmobiliarios",
+        "Recorridos de hospedajes",
+        "Fotografía de propiedades"
+      ]
+    },
+    {
+      "id": "marketing",
+      "name": "Marketing",
+      "short": "Marketing",
+      "icon": "chart",
+      "sort": 3,
+      "visible": true,
+      "image": "",
+      "subImages": {},
+      "desc": "Estrategias claras para atraer clientes: posicionamiento, embudos de venta y campañas pagadas medidas con resultados reales.",
+      "roles": [
+        "Estrategia",
+        "Campañas",
+        "Reportes"
+      ],
+      "subs": [
+        "Estrategia de marketing",
+        "Campañas pagadas",
+        "Embudos de venta"
+      ]
+    },
+    {
+      "id": "redes",
+      "name": "Redes sociales",
+      "short": "Redes",
+      "icon": "phone",
+      "sort": 4,
+      "visible": true,
+      "image": "assets/img/redes.webp",
+      "subImages": {},
+      "desc": "Gestión completa de tus redes: calendario de contenidos, diseño de piezas, publicación y reportes mensuales.",
+      "roles": [
+        "Gestión",
+        "Contenido",
+        "Comunidad"
+      ],
+      "subs": [
+        "Gestión de redes",
+        "Contenido para redes"
       ]
     },
     {
       "id": "diseno",
       "name": "Diseño gráfico",
       "short": "Diseño",
-      "sort": 3,
+      "icon": "pen",
+      "sort": 5,
       "visible": true,
-      "visual": "design",
       "image": "assets/img/diseno.webp",
       "subImages": {},
       "desc": "Identidades que se reconocen al primer vistazo: logos, branding completo y piezas gráficas para imprimir o publicar.",
@@ -94,24 +133,86 @@
       ]
     },
     {
-      "id": "redes",
-      "name": "Redes sociales y marketing",
-      "short": "Redes",
-      "sort": 4,
+      "id": "web",
+      "name": "Páginas web",
+      "short": "Web",
+      "icon": "browser",
+      "sort": 6,
       "visible": true,
-      "visual": "social",
-      "image": "assets/img/redes.webp",
+      "image": "assets/img/web.webp",
       "subImages": {},
-      "desc": "Gestiono tus redes con una estrategia clara: qué publicar, cuándo y para quién, con reportes de resultados.",
+      "desc": "Sitios rápidos, claros y pensados para convertir visitas en clientes. Diseño, desarrollo, dominio y publicación.",
       "roles": [
-        "Estrategia",
-        "Gestión",
-        "Reportes"
+        "Diseño UX/UI",
+        "Desarrollo",
+        "Publicación"
       ],
       "subs": [
-        "Gestión de redes",
-        "Estrategia de marketing",
-        "Campañas pagadas"
+        "Landing pages",
+        "Sitios corporativos",
+        "Tiendas online"
+      ]
+    },
+    {
+      "id": "apps",
+      "name": "Aplicaciones",
+      "short": "Apps",
+      "icon": "app",
+      "sort": 7,
+      "visible": true,
+      "image": "",
+      "subImages": {},
+      "desc": "Aplicaciones web y móviles a medida para tus clientes o tu equipo, desde el prototipo hasta la publicación.",
+      "roles": [
+        "Prototipo",
+        "Desarrollo",
+        "Publicación"
+      ],
+      "subs": [
+        "Apps web",
+        "Apps móviles"
+      ]
+    },
+    {
+      "id": "sistemas",
+      "name": "Sistemas",
+      "short": "Sistemas",
+      "icon": "grid",
+      "sort": 8,
+      "visible": true,
+      "image": "",
+      "subImages": {},
+      "desc": "Sistemas de gestión a medida: reservas, inventario, clientes y paneles de control para ordenar tu negocio.",
+      "roles": [
+        "Análisis",
+        "Desarrollo",
+        "Soporte"
+      ],
+      "subs": [
+        "Sistemas de gestión",
+        "Paneles y reportes",
+        "CRM"
+      ]
+    },
+    {
+      "id": "automatizaciones",
+      "name": "Automatizaciones",
+      "short": "Automatización",
+      "icon": "bolt",
+      "sort": 9,
+      "visible": true,
+      "image": "",
+      "subImages": {},
+      "desc": "Tareas repetitivas que se hacen solas: respuestas automáticas, integraciones entre apps, chatbots e inteligencia artificial.",
+      "roles": [
+        "Diagnóstico",
+        "Integración",
+        "IA"
+      ],
+      "subs": [
+        "Flujos automáticos",
+        "Chatbots e IA",
+        "Integraciones"
       ]
     }
   ],
@@ -128,8 +229,8 @@
       "highlighted": false,
       "desc": "Un video vertical listo para publicar.",
       "features": [
-        "Guion narrativo",
-        "1 jornada corta de grabación",
+        "Guion",
+        "Grabación",
         "Edición con subtítulos",
         "Hasta 60 segundos",
         "1 ronda de cambios"
@@ -156,7 +257,7 @@
     {
       "id": "pk_inmo",
       "kind": "paquete",
-      "category": "contenido",
+      "category": "realestate",
       "name": "Propiedad completa",
       "price": 240,
       "period": "por propiedad",
@@ -165,9 +266,76 @@
       "desc": "Para corredoras e inmobiliarias.",
       "features": [
         "Recorrido en video horizontal y vertical",
-        "Recorrido 360° navegable",
-        "Fotos de los espacios",
+        "20 fotografías editadas",
         "Entrega en 72 horas"
+      ]
+    },
+    {
+      "id": "pk_hosp",
+      "kind": "paquete",
+      "category": "realestate",
+      "name": "Hospedaje listo para reservar",
+      "price": 290,
+      "period": "por propiedad",
+      "sort": 4,
+      "highlighted": true,
+      "desc": "Para cabañas, hoteles y anfitriones de Airbnb o Booking.",
+      "features": [
+        "Recorrido en video del hospedaje",
+        "30 fotografías editadas",
+        "Video vertical para redes",
+        "Fotos optimizadas para Airbnb y Booking"
+      ]
+    },
+    {
+      "id": "pk_mkt",
+      "kind": "paquete",
+      "category": "marketing",
+      "name": "Estrategia + campañas",
+      "price": 600,
+      "period": "al mes",
+      "sort": 5,
+      "highlighted": true,
+      "desc": "Crecimiento con objetivos claros.",
+      "features": [
+        "Estrategia de marketing",
+        "Campañas en Meta y Google (gestión)",
+        "Embudo de venta",
+        "Reunión mensual de resultados"
+      ]
+    },
+    {
+      "id": "pk_redes",
+      "kind": "paquete",
+      "category": "redes",
+      "name": "Gestión esencial",
+      "price": 330,
+      "period": "al mes",
+      "sort": 6,
+      "highlighted": false,
+      "desc": "Presencia constante y ordenada.",
+      "features": [
+        "12 publicaciones al mes",
+        "Diseño de piezas",
+        "Copys y hashtags",
+        "Reporte mensual"
+      ]
+    },
+    {
+      "id": "pk_brand",
+      "kind": "paquete",
+      "category": "diseno",
+      "name": "Branding completo",
+      "price": 490,
+      "period": "por proyecto",
+      "sort": 7,
+      "highlighted": true,
+      "desc": "Tu identidad lista para usar en todo.",
+      "features": [
+        "Logo + variantes",
+        "Paleta y tipografías",
+        "Manual de marca",
+        "Plantillas para redes"
       ]
     },
     {
@@ -177,7 +345,7 @@
       "name": "Landing page",
       "price": 390,
       "period": "por proyecto",
-      "sort": 4,
+      "sort": 8,
       "highlighted": false,
       "desc": "Una página enfocada en un objetivo.",
       "features": [
@@ -194,7 +362,7 @@
       "name": "Sitio web pro",
       "price": 820,
       "period": "por proyecto",
-      "sort": 5,
+      "sort": 9,
       "highlighted": true,
       "desc": "Sitio completo con panel para editar.",
       "features": [
@@ -205,55 +373,85 @@
       ]
     },
     {
-      "id": "pk_brand",
+      "id": "pk_app",
       "kind": "paquete",
-      "category": "diseno",
-      "name": "Branding completo",
-      "price": 490,
-      "period": "por proyecto",
-      "sort": 6,
+      "category": "apps",
+      "name": "App a medida",
+      "price": 1500,
+      "period": "desde",
+      "sort": 10,
       "highlighted": true,
-      "desc": "Tu identidad lista para usar en todo.",
+      "desc": "Tu idea convertida en una app funcional.",
       "features": [
-        "Logo + variantes",
-        "Paleta y tipografías",
-        "Manual de marca",
-        "Plantillas para redes"
+        "Prototipo navegable",
+        "App web o móvil",
+        "Panel de administración",
+        "Publicación y soporte inicial"
       ]
     },
     {
-      "id": "pk_redes",
+      "id": "pk_sis",
       "kind": "paquete",
-      "category": "redes",
-      "name": "Gestión esencial",
-      "price": 330,
-      "period": "al mes",
-      "sort": 7,
+      "category": "sistemas",
+      "name": "Sistema de gestión",
+      "price": 1200,
+      "period": "desde",
+      "sort": 11,
       "highlighted": false,
-      "desc": "Presencia constante y ordenada.",
+      "desc": "Ordena reservas, clientes o inventario en un solo lugar.",
       "features": [
-        "12 publicaciones al mes",
-        "Diseño de piezas",
-        "Copys y hashtags",
-        "Reporte mensual"
+        "Levantamiento de procesos",
+        "Usuarios y permisos",
+        "Reportes y paneles",
+        "Capacitación"
       ]
     },
     {
-      "id": "pk_estrategia",
+      "id": "pk_auto",
       "kind": "paquete",
-      "category": "redes",
-      "name": "Gestión + estrategia",
-      "price": 600,
-      "period": "al mes",
-      "sort": 8,
-      "highlighted": true,
-      "desc": "Crecimiento con objetivos claros.",
+      "category": "automatizaciones",
+      "name": "Automatización",
+      "price": 250,
+      "period": "desde",
+      "sort": 12,
+      "highlighted": false,
+      "desc": "Una tarea repetitiva que se hace sola.",
       "features": [
-        "Estrategia de marketing",
-        "16 publicaciones + 8 historias",
-        "Campañas pagadas (gestión)",
-        "Reunión mensual de resultados"
+        "Diagnóstico del proceso",
+        "Integración entre tus apps",
+        "Pruebas y puesta en marcha",
+        "Guía de uso"
       ]
+    },
+    {
+      "id": "sv_foto",
+      "kind": "servicio",
+      "category": "realestate",
+      "name": "Fotografía de propiedad",
+      "price": 120,
+      "period": "por propiedad",
+      "sort": 20,
+      "desc": "20 fotografías editadas"
+    },
+    {
+      "id": "sv_motion",
+      "kind": "servicio",
+      "category": "contenido",
+      "name": "Motion graphics",
+      "price": 100,
+      "period": "desde",
+      "sort": 21,
+      "desc": "Animación de logo, textos o infografías"
+    },
+    {
+      "id": "sv_edicion",
+      "kind": "servicio",
+      "category": "contenido",
+      "name": "Solo edición",
+      "price": 65,
+      "period": "por video",
+      "sort": 22,
+      "desc": "Tú grabas, yo edito"
     },
     {
       "id": "sv_logo",
@@ -262,7 +460,7 @@
       "name": "Logo",
       "price": 130,
       "period": "",
-      "sort": 20,
+      "sort": 23,
       "desc": "3 propuestas + archivos finales"
     },
     {
@@ -272,38 +470,18 @@
       "name": "Flyer",
       "price": 30,
       "period": "por pieza",
-      "sort": 21,
+      "sort": 24,
       "desc": "Impresión o digital"
     },
     {
-      "id": "sv_motion",
+      "id": "sv_bot",
       "kind": "servicio",
-      "category": "contenido",
-      "name": "Motion graphics",
-      "price": 100,
+      "category": "automatizaciones",
+      "name": "Chatbot de WhatsApp o web",
+      "price": 350,
       "period": "desde",
-      "sort": 22,
-      "desc": "Animación de logo, textos o infografías"
-    },
-    {
-      "id": "sv_360",
-      "kind": "servicio",
-      "category": "contenido",
-      "name": "Recorrido 360°",
-      "price": 160,
-      "period": "por propiedad",
-      "sort": 23,
-      "desc": "Tour virtual navegable para web y portales"
-    },
-    {
-      "id": "sv_edicion",
-      "kind": "servicio",
-      "category": "contenido",
-      "name": "Solo edición",
-      "price": 65,
-      "period": "por video",
-      "sort": 24,
-      "desc": "Tú grabas, yo edito"
+      "sort": 25,
+      "desc": "Responde, agenda y deriva consultas automáticamente"
     }
   ]
 }

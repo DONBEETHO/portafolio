@@ -64,9 +64,9 @@ El panel necesita una llave para poder guardar en tu repositorio. Solo tiene per
 2. Elige la categoría, la subcategoría y el tipo de contenido:
    - **Video subido (MP4):** súbelo directo. Si no pones portada, se crea sola desde el video.
    - **YouTube o Vimeo:** pega el enlace. Es lo mejor para videos largos o en 4K (pueden ser "no listados").
-   - **Imágenes / galería:** logos, branding, flyers, posts. Puedes subir varias.
-   - **Recorrido 360°:** la foto o el video panorámico (formato 2:1) y se ve navegable.
-   - **Tour incrustado:** enlace de Matterport, Kuula, Momento360, etc.
+   - **Fotografías / galería:** propiedades, logos, branding, flyers, posts. Puedes subir varias.
+   - **Fotos adicionales:** en cualquier tipo puedes sumar fotografías (ideal para hospedajes y propiedades: el recorrido en video más sus fotos).
+   - **Contenido incrustado:** enlace de Matterport, Canva, Figma o la demo de una app.
    - **Página web:** el enlace del sitio y una captura como portada.
 3. Marca **qué hiciste** (Guion narrativo, Grabación, Edición…), agrega cliente, año, descripción y resultados. Presiona **Guardar**.
 4. Repite con todos los que quieras. Los cambios quedan como borrador en tu navegador.
@@ -75,7 +75,7 @@ El panel necesita una llave para poder guardar en tu repositorio. Solo tiene per
 Mientras tengas cambios sin publicar, verás una barra roja en el sitio. Solo la ves tú.
 
 También puedes editar desde el panel:
-- **Categorías:** imagen de cada sección e imágenes por subcategoría. Mientras una sección no tenga trabajos, muestra tarjetas de "Próximamente" con esas imágenes.
+- **Categorías:** los 9 servicios (nombre, descripción, subcategorías, ícono e imagen opcional). Mientras no subas trabajos, la sección Proyectos muestra tarjetas de "Próximamente".
 - **Precios:** paquetes y servicios individuales. Si dejas el precio vacío, se muestra "A cotizar".
 - **Ajustes:** textos del inicio, WhatsApp, correo, redes y moneda. Pon tu número de WhatsApp con código de país, sin + ni espacios (ejemplo: `56912345678`).
 
@@ -99,4 +99,4 @@ También puedes editar desde el panel:
 
 **¿Cómo cambio los colores?** En `index.html`, al inicio del `<style>`, están las variables `--acc`, `--acc2` y `--acc3`.
 
-**Quiero cambiar el video del inicio.** Desde **Ajustes → Video de fondo** en el panel, o reemplaza `assets/hero.mp4` en el repositorio.
+**Quiero cambiar el video del iPhone de la portada.** Desde **Ajustes → Video en la pantalla del iPhone 3D**. Lo ideal es un reel vertical tuyo de menos de 15 MB.
